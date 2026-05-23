@@ -8,10 +8,10 @@ const Footer = () => {
         <a href="#proyek">Proyek</a>
       </div>
       <div className="flex items-center gap-3">
-        <a href="https://github.com/5Uph1">
+        <a href="https://github.com/5Uph1" target="_blank">
           <i className="ri-github-fill ri-2x"></i>
         </a>
-        <a href="https://www.instagram.com/alifsufim/">
+        <a href="https://www.instagram.com/alifsufim/" target="_blank">
           <i className="ri-instagram-fill ri-2x"></i>
         </a>
         <a href="https://wa.me/6285814286460" target="_blank">
